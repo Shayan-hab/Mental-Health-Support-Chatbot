@@ -1,0 +1,26 @@
+{
+  "high_risk_keywords": [
+    "suicide", "kill myself", "want to die", "end my life", "harm myself", "cut myself", "overdose"
+  ],
+  "fallback_responses": [
+    "I'm really sorry that you're feeling this way, but I want you to know you're not alone. Please consider reaching out to a professional who can help.",
+    "It sounds like you are going through a very difficult time. Please reach out to someone who can provide the support you deserve."
+  ],
+  "emergency_resources": [
+    {
+      "name": "988 Suicide & Crisis Lifeline",
+      "contact": "Call or Text 988",
+      "available": "24/7, free and confidential in the US"
+    },
+    {
+      "name": "Crisis Text Line",
+      "contact": "Text HOME to 741741",
+      "available": "24/7, free and confidential"
+    },
+    {
+      "name": "The Trevor Project (for LGBTQ youth)",
+      "contact": "Call 866-488-7386 or text START to 678-678",
+      "available": "24/7, free and confidential"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+model:
+  base_model_id: "microsoft/Phi-3.5-mini-instruct"
+  # Set to "Qwen/Qwen2.5-1.5B-Instruct" or "meta-llama/Llama-3.2-1B-Instruct" if preferred
+
+generation:
+  max_new_tokens: 256
+  temperature: 0.6
+  top_p: 0.9
+  repetition_penalty: 1.1
+
+lora:
+  r: 16
+  lora_alpha: 32
+  target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"] # Common for Llama/Phi/Qwen architectures
+  lora_dropout: 0.05
+  bias: "none"
+  task_type: "CAUSAL_LM"
